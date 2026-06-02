@@ -75,7 +75,7 @@ The dataset used for this project was obtained from a structured survey/question
 
 ## 6. Key Features and Insights
 ![DASHBORAD](HEALTH_SEEKING_DASHBOARD.jpg)
-![DASHBORAD](CITY_TREASURY_DASHBOARD2.PNG)
+![DASHBORAD](HEALTH_SEEKING_DASHBOARD2.jpg)
 
 ## Key Features of the Dashboard
 ### Interactive Filters (Slicers)
