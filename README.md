@@ -74,7 +74,7 @@ The dataset used for this project was obtained from a structured survey/question
    * Power BI (Data Visualization & Dashboard Development)
 
 ## 6. Key Features and Insights
-![DASHBORAD](CITY_TREASURY_DASHBOARD.PNG)
+![DASHBORAD](HEALTH_SEEKING_DASHBOARD.jpg)
 ![DASHBORAD](CITY_TREASURY_DASHBOARD2.PNG)
 
 ## Key Features of the Dashboard
